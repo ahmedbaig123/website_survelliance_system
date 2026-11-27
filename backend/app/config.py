@@ -1,0 +1,2 @@
+DEFAULT_TIMEOUT = 10
+USER_AGENT = "WebsiteMonitor/1.0"
